@@ -30,11 +30,11 @@
     {
       "group": "com.periut",
       "artifact": "retroapi",
-      "version": "0.4.1",
-      "path": "repository/com/periut/retroapi/0.4.1/retroapi-0.4.1.jar",
+      "version": "0.5.0",
+      "path": "repository/com/periut/retroapi/0.5.0/retroapi-0.5.0.jar",
       "repo": "matthewperiut/RetroAPI",
       "branch": "main",
-      "commit": "afd6b0b"
+      "commit": "7ada164"
     },
     {
       "group": "com.periut",
