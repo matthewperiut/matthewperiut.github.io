@@ -39,11 +39,11 @@
     {
       "group": "com.periut",
       "artifact": "retrocommands",
-      "version": "0.8.0",
-      "path": "repository/com/periut/retrocommands/0.8.0/retrocommands-0.8.0.jar",
+      "version": "0.8.1",
+      "path": "repository/com/periut/retrocommands/0.8.1/retrocommands-0.8.1.jar",
       "repo": "matthewperiut/retrocommands",
       "branch": "master",
-      "commit": "244f1ed"
+      "commit": "d07c8d5"
     },
     {
       "group": "com.periut",
