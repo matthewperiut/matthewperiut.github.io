@@ -138,11 +138,11 @@
     {
       "group": "com.periut",
       "artifact": "retrodragon",
-      "version": "0.2.3",
-      "path": "repository/com/periut/retrodragon/0.2.3/retrodragon-0.2.3.jar",
+      "version": "0.2.4",
+      "path": "repository/com/periut/retrodragon/0.2.4/retrodragon-0.2.4.jar",
       "repo": "matthewperiut/retrodragon",
       "branch": "main",
-      "commit": "e8a698d"
+      "commit": "996bead"
     }
   ]
 }
