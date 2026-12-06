@@ -143,6 +143,15 @@
       "repo": "matthewperiut/retrodragon",
       "branch": "main",
       "commit": "a530dd1"
+    },
+    {
+      "group": "com.periut",
+      "artifact": "retrodragon",
+      "version": "0.2.6",
+      "path": "repository/com/periut/retrodragon/0.2.6/retrodragon-0.2.6.jar",
+      "repo": "matthewperiut/retrodragon",
+      "branch": "492b043259c4a18b8f587090eae8e2d63fc6954a",
+      "commit": "492b043"
     }
   ]
 }
