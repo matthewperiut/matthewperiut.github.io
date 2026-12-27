@@ -48,7 +48,6 @@ ploceus {
 }
 
 repositories {
-	mavenLocal()
 	maven { url = 'https://matthewperiut.github.io/repository' } <span class="c">// gen2 mod deps (retroapi, retrodragon)</span>
 	maven { url = 'https://maven.glass-launcher.net/releases/' } <span class="c">// biny mappings</span>
 	<span class="c">// Loom >= 1.17 claims the whole org.lwjgl group for Mojang's libraries repo, which mirrors</span>
@@ -58,6 +57,7 @@ repositories {
 		forRepository { mavenCentral() }
 		filter { includeGroup('org.lwjgl') }
 	}
+	mavenLocal()
 }
 
 dependencies {
@@ -182,7 +182,7 @@ client_sparrow_build = 2
 server_sparrow_build = 2
 biny_nests_build = 2
 
-osl_version = 0.20.3</code></pre></div>
+osl_version = 0.27.0</code></pre></div>
 
 <h3>fabric.mod.json, your passport</h3>
 <p>Three things change from the stock template: the Minecraft version becomes beta (note the loader's spelling: <code>1.0.0-beta.7.3</code>), the mod now <em>depends</em> on RetroAPI so the loader refuses to launch without it (a crash at the door beats a crash in the basement), and the entrypoint key becomes <code>retroapi</code> rather than <code>init</code>:</p>
@@ -205,7 +205,7 @@ osl_version = 0.20.3</code></pre></div>
 		"fabricloader": "&gt;=0.17.3",
 		"minecraft": "1.0.0-beta.7.3",
 		"retroapi": "&gt;=0.5.8",
-		"osl-entrypoints": "&gt;=0.4.0"
+		"osl-entrypoints": "&gt;=0.5.0"
 	}
 }</code></pre></div>
 
