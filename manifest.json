@@ -170,6 +170,24 @@
       "repo": "matthewperiut/retroconvert",
       "branch": "e2efbd620a1169741fa2e8e95bef760fc4f90d30",
       "commit": "e2efbd6"
+    },
+    {
+      "group": "com.periut",
+      "artifact": "retroconvert-gradle",
+      "version": "1.0.6",
+      "path": "repository/com/periut/retroconvert-gradle/1.0.6/retroconvert-gradle-1.0.6.jar",
+      "repo": "matthewperiut/retroconvert",
+      "branch": "912f28fc98cd266ff8e3a4e9ff3a2739c4b6c64c",
+      "commit": "912f28f"
+    },
+    {
+      "group": "com.periut",
+      "artifact": "retroconvert",
+      "version": "1.0.6+mcb1.7.3",
+      "path": "repository/com/periut/retroconvert/1.0.6+mcb1.7.3/retroconvert-1.0.6+mcb1.7.3.jar",
+      "repo": "matthewperiut/retroconvert",
+      "branch": "912f28fc98cd266ff8e3a4e9ff3a2739c4b6c64c",
+      "commit": "912f28f"
     }
   ]
 }

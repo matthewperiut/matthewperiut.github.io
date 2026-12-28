@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.periut",
+    "module": "retroconvert-gradle",
+    "version": "1.0.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "retroconvert-gradle-1.0.6.jar",
+          "url": "retroconvert-gradle-1.0.6.jar",
+          "size": 444702,
+          "sha512": "2277c0db521a6dc614582582a7539aaa99bcb12d7391f49cd1182acafd2a0a08a193e391ebb706fb53236196b3992ecc0856b6ac5f02cd9965550af992df7e24",
+          "sha256": "2f6beb6e5e6da9a083dfde7a38b37faa5d5e06e46ca3836c8e57c5af0d61263f",
+          "sha1": "8e3ff3502a400e8bb7169fa627090db474354467",
+          "md5": "50a9de273b2e44b40e31145726574331"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.ow2.asm",
+          "module": "asm",
+          "version": {
+            "requires": "9.6"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-commons",
+          "version": {
+            "requires": "9.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "retroconvert-gradle-1.0.6.jar",
+          "url": "retroconvert-gradle-1.0.6.jar",
+          "size": 444702,
+          "sha512": "2277c0db521a6dc614582582a7539aaa99bcb12d7391f49cd1182acafd2a0a08a193e391ebb706fb53236196b3992ecc0856b6ac5f02cd9965550af992df7e24",
+          "sha256": "2f6beb6e5e6da9a083dfde7a38b37faa5d5e06e46ca3836c8e57c5af0d61263f",
+          "sha1": "8e3ff3502a400e8bb7169fa627090db474354467",
+          "md5": "50a9de273b2e44b40e31145726574331"
+        }
+      ]
+    }
+  ]
+}
