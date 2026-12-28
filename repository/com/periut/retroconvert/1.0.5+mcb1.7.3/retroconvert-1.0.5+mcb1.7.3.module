@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.periut",
+    "module": "retroconvert",
+    "version": "1.0.5+mcb1.7.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "retroconvert-1.0.5+mcb1.7.3.jar",
+          "url": "retroconvert-1.0.5+mcb1.7.3.jar",
+          "size": 439395,
+          "sha512": "f2862d788def04a86684becee144533f4bf93be80d679af3108e9d178199115b3d0fadb285a8912c356db43f1a62664e5eaf28a6bea617f6e033f320f747ce37",
+          "sha256": "6a88fd88125455d76cb5419ce0ca71d5bdb821f0876362de24c0ef9fb06fadf6",
+          "sha1": "ff328cab90106d962cd9b0a583952f4107d56887",
+          "md5": "c17e80e7df6400cbb65fa98c970eab02"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "retroconvert-1.0.5+mcb1.7.3.jar",
+          "url": "retroconvert-1.0.5+mcb1.7.3.jar",
+          "size": 439395,
+          "sha512": "f2862d788def04a86684becee144533f4bf93be80d679af3108e9d178199115b3d0fadb285a8912c356db43f1a62664e5eaf28a6bea617f6e033f320f747ce37",
+          "sha256": "6a88fd88125455d76cb5419ce0ca71d5bdb821f0876362de24c0ef9fb06fadf6",
+          "sha1": "ff328cab90106d962cd9b0a583952f4107d56887",
+          "md5": "c17e80e7df6400cbb65fa98c970eab02"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "retroconvert-1.0.5+mcb1.7.3-sources.jar",
+          "url": "retroconvert-1.0.5+mcb1.7.3-sources.jar",
+          "size": 390698,
+          "sha512": "4aa27c3f6a7ecd578465f28d208e937a07437fb86ba6a7002b7ca70624d8145867b60aa41b7bcfb9533a7d66cbe4ada33ba3589da102ff447fbd7b88d01170a6",
+          "sha256": "f13c036eaafe36efbf6fc9591bfae6cb2d735085952da9ed0ab2aa50066b9eaa",
+          "sha1": "1ded1449a38df498cb5c432644b52183e9a0370f",
+          "md5": "98cc4df49048234fd092ca414ee443ff"
+        }
+      ]
+    }
+  ]
+}
